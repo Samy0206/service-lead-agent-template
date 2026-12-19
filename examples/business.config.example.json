@@ -1,0 +1,14 @@
+{
+  "businessName": "Example Plumbing & Heating",
+  "trades": ["plumbing", "heating"],
+  "services": ["heating repair", "boiler service", "blocked drain", "bathroom installation"],
+  "serviceAreaPostalCodes": ["68161", "68165", "67059"],
+  "openingHours": {
+    "mondayToFriday": "07:00-17:00",
+    "saturday": "closed",
+    "sunday": "closed"
+  },
+  "languages": ["de", "en"],
+  "notificationEmail": "leads@example.com",
+  "emergencyKeywords": ["gas smell", "Gasgeruch", "water burst", "Rohrbruch"]
+}
